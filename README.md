@@ -1,1 +1,3 @@
-# Food_Ai
+# Food AI Project
+
+This is my MERN + AI project.
